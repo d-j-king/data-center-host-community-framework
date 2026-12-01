@@ -1,6 +1,6 @@
 # A Host Community Framework for Data Centers: Day One Actions and Follow-On Legislation
 
-Daniel King, Foundation for American Innovation. November 2026. Discussion draft, not an official position of the Foundation for American Innovation.
+Daniel King, Foundation for American Innovation. November 2026.
 
 Web version: https://danielk.ing/data-center-policy/host-community-framework-memo/. Part of [Model Data Center Policy](https://danielk.ing/data-center-policy/).
 

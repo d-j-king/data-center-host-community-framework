@@ -1,6 +1,6 @@
 # Optional Model Provision: Brownfield Data Center Redevelopment
 
-Daniel King, Foundation for American Innovation. November 2026. Discussion draft, not an official position of the Foundation for American Innovation.
+Daniel King, Foundation for American Innovation. November 2026.
 
 Web version: https://danielk.ing/data-center-policy/brownfield-redevelopment-module/. Part of [Model Data Center Policy](https://danielk.ing/data-center-policy/).
 

@@ -1,6 +1,6 @@
 # Model Bill A: Data Center Host Community Framework Act
 
-Daniel King, Foundation for American Innovation. November 2026. Discussion draft, not an official position of the Foundation for American Innovation.
+Daniel King, Foundation for American Innovation. November 2026.
 
 Web version: https://danielk.ing/data-center-policy/model-bill-host-community-framework-act/. Part of [Model Data Center Policy](https://danielk.ing/data-center-policy/).
 

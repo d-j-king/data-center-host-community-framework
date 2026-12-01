@@ -1,6 +1,6 @@
 # Model Data Center Policy
 
-Daniel King, [Foundation for American Innovation](https://thefai.org). November 2026. Discussion draft, not an official position of the Foundation for American Innovation.
+Daniel King, [Foundation for American Innovation](https://thefai.org). November 2026.
 
 For compute campuses planned at 50 MW or more, this proposed Host Community Framework would require companies to complete a standardized disclosure on the data center being planned. It would provide host communities with an annual dividend of $50,000 per MW-year on each commissioned MW above 50 up to 100 MW, then $100,000 per MW-year on each additional MW. The framework would establish minimum physical-performance standards, predictable rules for later campus expansions, and an online registry of data center agreements across the state.
 

@@ -1,6 +1,6 @@
 # Data Center Project Disclosure, Stage 2: Detailed Technical Supplement
 
-Daniel King, Foundation for American Innovation. November 2026. Discussion draft, not an official position of the Foundation for American Innovation.
+Daniel King, Foundation for American Innovation. November 2026.
 
 Web version: https://danielk.ing/data-center-policy/project-disclosure-stage-2/. Part of [Model Data Center Policy](https://danielk.ing/data-center-policy/).
 

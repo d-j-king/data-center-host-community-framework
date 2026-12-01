@@ -1,6 +1,6 @@
 # Data Center Project Disclosure, Stage 1: Initial Project Disclosure
 
-Daniel King, Foundation for American Innovation. November 2026. Discussion draft, not an official position of the Foundation for American Innovation.
+Daniel King, Foundation for American Innovation. November 2026.
 
 Web version: https://danielk.ing/data-center-policy/project-disclosure-stage-1/. Part of [Model Data Center Policy](https://danielk.ing/data-center-policy/).
 
