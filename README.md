@@ -10,7 +10,7 @@ Web version: https://danielk.ing/data-center-policy/
 
 | Document | Summary | Web |
 | --- | --- | --- |
-| [TL;DR: A Host Community Framework for Data Centers](host-community-framework-memo.md) | 4-page policy memo. Day-one executive actions and follow-on legislation for campuses of 50 MW or more. | [HTML](https://danielk.ing/data-center-policy/host-community-framework-memo/) |
+| [TL;DR: A Host Community Framework for Data Centers](host-community-framework-memo.md) | This policy memo comprises day-one executive actions and follow-on legislation for campuses of 50 MW or more. | [HTML](https://danielk.ing/data-center-policy/host-community-framework-memo/) |
 | [Model Bill A: Data Center Host Community Framework Act](model-bill-host-community-framework-act.md) | Two-stage project disclosures, statewide physical-performance standards, development envelopes, and a public project registry. | [HTML](https://danielk.ing/data-center-policy/model-bill-host-community-framework-act/) |
 | [Model Bill B: Host Community Dividend and Independent Review](model-bill-host-community-dividend.md) | An annual dividend to host localities of $50,000 per MW-year above 50 MW and $100,000 per MW-year above 100 MW, plus a developer-funded account for independent technical review. | [HTML](https://danielk.ing/data-center-policy/model-bill-host-community-dividend/) |
 | [Model Host Community Agreement](model-host-community-agreement.md) | Template contract between a host locality and a data center developer, with exhibits and an optional clause bank. | [HTML](https://danielk.ing/data-center-policy/model-host-community-agreement/) |
